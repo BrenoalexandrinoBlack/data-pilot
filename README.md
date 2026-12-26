@@ -51,18 +51,6 @@ O dashboard funciona sem chave. O chat depende da disponibilidade, dos limites e
 | `get_top_products` | Cinco produtos com maior receita |
 | `get_cancellation_rate` | Taxa de cancelamento |
 
-## Publicar no GitHub
-Crie um repositório público chamado `data-pilot`. Na pasta do projeto:
-```bash
-git init
-git add .
-git status
-git commit -m "feat: create Data Pilot sales analytics app"
-git branch -M main
-git remote add origin https://github.com/SEU-USUARIO/data-pilot.git
-git push -u origin main
-```
-Antes do push, confira que `.env` não está entre os arquivos preparados.
 
 ## Próximas melhorias
 - Filtro por intervalo de datas.
