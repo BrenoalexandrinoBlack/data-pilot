@@ -1,0 +1,1 @@
+Adicione aqui capturas reais após executar o aplicativo.\n

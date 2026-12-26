@@ -1,0 +1,301 @@
+order_id,order_date,customer_id,product,category,city,quantity,unit_price,status
+PED0001,2025-05-21,CLI0032,Fone Bluetooth,Eletrônicos,Caruaru,1,149.9,completed
+PED0002,2025-01-17,CLI0004,Monitor 24 pol,Eletrônicos,Recife,1,899.0,completed
+PED0003,2025-11-29,CLI0090,Mouse sem fio,Eletrônicos,Petrolina,1,89.9,completed
+PED0004,2025-03-23,CLI0090,Tênis corrida,Esportes,Jaboatão,1,349.9,completed
+PED0005,2025-02-17,CLI0049,Tênis corrida,Esportes,Recife,1,349.9,completed
+PED0006,2025-08-24,CLI0069,Tênis corrida,Esportes,Recife,4,349.9,completed
+PED0007,2025-10-23,CLI0025,Garrafa térmica,Esportes,Garanhuns,1,79.9,completed
+PED0008,2025-04-30,CLI0111,Tênis corrida,Esportes,Recife,1,349.9,completed
+PED0009,2025-07-09,CLI0046,Mochila esportiva,Esportes,Caruaru,2,159.9,completed
+PED0010,2025-10-01,CLI0094,Mouse sem fio,Eletrônicos,Caruaru,1,89.9,completed
+PED0011,2025-01-29,CLI0030,Jogo de panelas,Casa,Recife,2,329.0,completed
+PED0012,2025-10-18,CLI0113,Mouse sem fio,Eletrônicos,Garanhuns,1,89.9,completed
+PED0013,2025-03-15,CLI0034,Livro de Finanças,Livros,Caruaru,1,94.9,completed
+PED0014,2025-10-26,CLI0052,Colchonete,Esportes,Olinda,1,119.9,pending
+PED0015,2025-01-25,CLI0111,Livro de Python,Livros,Recife,1,89.9,completed
+PED0016,2025-07-17,CLI0049,Livro de Python,Livros,Petrolina,4,89.9,completed
+PED0017,2025-12-16,CLI0114,Fone Bluetooth,Eletrônicos,Petrolina,2,149.9,completed
+PED0018,2025-05-31,CLI0056,Tênis corrida,Esportes,Caruaru,1,349.9,pending
+PED0019,2025-09-17,CLI0014,Mochila esportiva,Esportes,Garanhuns,1,159.9,completed
+PED0020,2025-07-11,CLI0098,Liquidificador,Casa,Caruaru,1,179.9,completed
+PED0021,2025-09-08,CLI0003,Teclado mecânico,Eletrônicos,Recife,3,259.9,cancelled
+PED0022,2025-01-30,CLI0031,Mochila esportiva,Esportes,Petrolina,3,159.9,completed
+PED0023,2025-09-30,CLI0099,Livro de Python,Livros,Caruaru,1,89.9,completed
+PED0024,2025-09-28,CLI0112,Jogo de panelas,Casa,Petrolina,1,329.0,completed
+PED0025,2025-07-24,CLI0086,Jogo de panelas,Casa,Garanhuns,1,329.0,cancelled
+PED0026,2025-05-07,CLI0029,Livro de Python,Livros,Recife,1,89.9,completed
+PED0027,2025-01-04,CLI0010,Liquidificador,Casa,Garanhuns,2,179.9,completed
+PED0028,2025-02-06,CLI0066,Teclado mecânico,Eletrônicos,Caruaru,1,259.9,completed
+PED0029,2025-05-05,CLI0101,Luminária,Casa,Jaboatão,2,99.9,completed
+PED0030,2025-07-01,CLI0055,Monitor 24 pol,Eletrônicos,Jaboatão,1,899.0,completed
+PED0031,2025-07-26,CLI0094,Fone Bluetooth,Eletrônicos,Olinda,2,149.9,completed
+PED0032,2025-10-02,CLI0058,Liquidificador,Casa,Caruaru,1,179.9,completed
+PED0033,2025-08-15,CLI0104,Cafeteira,Casa,Petrolina,1,219.9,completed
+PED0034,2025-05-02,CLI0022,Fone Bluetooth,Eletrônicos,Jaboatão,1,149.9,completed
+PED0035,2025-03-26,CLI0049,Livro de Python,Livros,Recife,4,89.9,completed
+PED0036,2025-08-05,CLI0090,Livro de Gestão,Livros,Garanhuns,4,74.9,completed
+PED0037,2025-04-08,CLI0038,Livro de Dados,Livros,Caruaru,4,109.9,completed
+PED0038,2025-01-30,CLI0007,Teclado mecânico,Eletrônicos,Petrolina,1,259.9,cancelled
+PED0039,2025-09-18,CLI0011,Cafeteira,Casa,Caruaru,1,219.9,completed
+PED0040,2025-03-03,CLI0114,Luminária,Casa,Petrolina,1,99.9,completed
+PED0041,2025-12-03,CLI0075,Monitor 24 pol,Eletrônicos,Petrolina,1,899.0,pending
+PED0042,2025-05-03,CLI0034,Jogo de panelas,Casa,Jaboatão,1,329.0,completed
+PED0043,2025-02-07,CLI0002,Livro de Gestão,Livros,Jaboatão,2,74.9,completed
+PED0044,2025-10-03,CLI0028,Fone Bluetooth,Eletrônicos,Petrolina,1,149.9,pending
+PED0045,2025-07-09,CLI0037,Mouse sem fio,Eletrônicos,Caruaru,1,89.9,completed
+PED0046,2025-12-08,CLI0105,Tênis corrida,Esportes,Petrolina,1,349.9,completed
+PED0047,2025-03-01,CLI0114,Jogo de panelas,Casa,Recife,2,329.0,completed
+PED0048,2025-06-25,CLI0027,Mochila esportiva,Esportes,Garanhuns,2,159.9,completed
+PED0049,2025-01-27,CLI0012,Livro de Gestão,Livros,Garanhuns,1,74.9,completed
+PED0050,2025-03-08,CLI0082,Teclado mecânico,Eletrônicos,Olinda,1,259.9,completed
+PED0051,2025-02-27,CLI0010,Livro de Python,Livros,Garanhuns,3,89.9,completed
+PED0052,2025-08-09,CLI0017,Mochila esportiva,Esportes,Recife,1,159.9,cancelled
+PED0053,2025-04-18,CLI0088,Teclado mecânico,Eletrônicos,Caruaru,2,259.9,completed
+PED0054,2025-05-02,CLI0111,Livro de Dados,Livros,Caruaru,4,109.9,completed
+PED0055,2025-04-02,CLI0095,Livro de Python,Livros,Olinda,2,89.9,completed
+PED0056,2025-03-23,CLI0101,Jogo de panelas,Casa,Garanhuns,1,329.0,cancelled
+PED0057,2025-04-13,CLI0105,Livro de Dados,Livros,Jaboatão,1,109.9,cancelled
+PED0058,2025-01-13,CLI0085,Liquidificador,Casa,Caruaru,1,179.9,completed
+PED0059,2025-06-29,CLI0083,Teclado mecânico,Eletrônicos,Petrolina,1,259.9,pending
+PED0060,2025-03-01,CLI0113,Tênis corrida,Esportes,Olinda,1,349.9,pending
+PED0061,2025-02-25,CLI0077,Tênis corrida,Esportes,Jaboatão,1,349.9,completed
+PED0062,2025-07-17,CLI0074,Livro de Python,Livros,Caruaru,1,89.9,completed
+PED0063,2025-07-06,CLI0056,Mouse sem fio,Eletrônicos,Recife,3,89.9,pending
+PED0064,2025-06-03,CLI0065,Tênis corrida,Esportes,Olinda,2,349.9,completed
+PED0065,2025-04-09,CLI0054,Mochila esportiva,Esportes,Garanhuns,3,159.9,completed
+PED0066,2025-07-27,CLI0071,Jogo de panelas,Casa,Recife,1,329.0,completed
+PED0067,2025-08-15,CLI0057,Colchonete,Esportes,Garanhuns,1,119.9,completed
+PED0068,2025-05-26,CLI0066,Cafeteira,Casa,Garanhuns,2,219.9,completed
+PED0069,2025-04-26,CLI0104,Jogo de panelas,Casa,Caruaru,1,329.0,completed
+PED0070,2025-08-22,CLI0054,Livro de Python,Livros,Garanhuns,1,89.9,completed
+PED0071,2025-07-24,CLI0032,Livro de Finanças,Livros,Caruaru,2,94.9,completed
+PED0072,2025-04-23,CLI0023,Monitor 24 pol,Eletrônicos,Garanhuns,1,899.0,completed
+PED0073,2025-08-22,CLI0018,Cafeteira,Casa,Jaboatão,2,219.9,pending
+PED0074,2025-11-10,CLI0105,Colchonete,Esportes,Garanhuns,3,119.9,completed
+PED0075,2025-09-01,CLI0058,Livro de Dados,Livros,Olinda,2,109.9,cancelled
+PED0076,2025-11-17,CLI0031,Colchonete,Esportes,Olinda,1,119.9,completed
+PED0077,2025-06-21,CLI0041,Jogo de panelas,Casa,Petrolina,1,329.0,completed
+PED0078,2025-12-28,CLI0028,Livro de Dados,Livros,Recife,1,109.9,completed
+PED0079,2025-02-01,CLI0027,Livro de Finanças,Livros,Jaboatão,1,94.9,completed
+PED0080,2025-09-02,CLI0001,Monitor 24 pol,Eletrônicos,Olinda,1,899.0,completed
+PED0081,2025-09-07,CLI0029,Livro de Dados,Livros,Olinda,1,109.9,completed
+PED0082,2025-03-26,CLI0108,Colchonete,Esportes,Jaboatão,3,119.9,pending
+PED0083,2025-10-31,CLI0073,Monitor 24 pol,Eletrônicos,Garanhuns,1,899.0,completed
+PED0084,2025-04-04,CLI0007,Luminária,Casa,Olinda,1,99.9,completed
+PED0085,2025-07-14,CLI0036,Garrafa térmica,Esportes,Jaboatão,1,79.9,completed
+PED0086,2025-06-29,CLI0029,Fone Bluetooth,Eletrônicos,Garanhuns,1,149.9,pending
+PED0087,2025-05-07,CLI0026,Fone Bluetooth,Eletrônicos,Recife,2,149.9,completed
+PED0088,2025-10-16,CLI0028,Livro de Python,Livros,Jaboatão,2,89.9,completed
+PED0089,2025-03-25,CLI0040,Cafeteira,Casa,Recife,1,219.9,pending
+PED0090,2025-04-12,CLI0010,Livro de Finanças,Livros,Petrolina,2,94.9,completed
+PED0091,2025-12-17,CLI0077,Teclado mecânico,Eletrônicos,Recife,2,259.9,completed
+PED0092,2025-09-30,CLI0055,Teclado mecânico,Eletrônicos,Garanhuns,1,259.9,completed
+PED0093,2025-08-04,CLI0106,Tênis corrida,Esportes,Jaboatão,1,349.9,pending
+PED0094,2025-08-11,CLI0023,Livro de Dados,Livros,Garanhuns,1,109.9,completed
+PED0095,2025-08-12,CLI0106,Livro de Finanças,Livros,Garanhuns,1,94.9,completed
+PED0096,2025-05-23,CLI0113,Cafeteira,Casa,Jaboatão,1,219.9,completed
+PED0097,2025-01-15,CLI0064,Livro de Gestão,Livros,Olinda,1,74.9,completed
+PED0098,2025-05-24,CLI0113,Garrafa térmica,Esportes,Petrolina,2,79.9,completed
+PED0099,2025-02-13,CLI0031,Mouse sem fio,Eletrônicos,Garanhuns,1,89.9,completed
+PED0100,2025-11-27,CLI0092,Luminária,Casa,Jaboatão,1,99.9,completed
+PED0101,2025-07-27,CLI0089,Mochila esportiva,Esportes,Caruaru,1,159.9,completed
+PED0102,2025-08-06,CLI0096,Livro de Gestão,Livros,Petrolina,1,74.9,completed
+PED0103,2025-05-09,CLI0030,Garrafa térmica,Esportes,Recife,2,79.9,completed
+PED0104,2025-04-21,CLI0095,Liquidificador,Casa,Jaboatão,1,179.9,completed
+PED0105,2025-04-10,CLI0038,Tênis corrida,Esportes,Caruaru,1,349.9,completed
+PED0106,2025-01-24,CLI0007,Jogo de panelas,Casa,Petrolina,1,329.0,pending
+PED0107,2025-01-07,CLI0074,Livro de Python,Livros,Olinda,1,89.9,completed
+PED0108,2025-05-10,CLI0111,Cafeteira,Casa,Jaboatão,1,219.9,completed
+PED0109,2025-10-23,CLI0081,Livro de Python,Livros,Garanhuns,1,89.9,completed
+PED0110,2025-05-08,CLI0016,Tênis corrida,Esportes,Petrolina,2,349.9,completed
+PED0111,2025-08-19,CLI0057,Luminária,Casa,Olinda,3,99.9,pending
+PED0112,2025-11-09,CLI0095,Tênis corrida,Esportes,Recife,3,349.9,completed
+PED0113,2025-12-05,CLI0011,Jogo de panelas,Casa,Caruaru,1,329.0,completed
+PED0114,2025-07-29,CLI0058,Cafeteira,Casa,Garanhuns,1,219.9,completed
+PED0115,2025-12-28,CLI0037,Jogo de panelas,Casa,Garanhuns,3,329.0,completed
+PED0116,2025-11-17,CLI0076,Jogo de panelas,Casa,Garanhuns,2,329.0,completed
+PED0117,2025-11-28,CLI0020,Mouse sem fio,Eletrônicos,Olinda,2,89.9,completed
+PED0118,2025-11-01,CLI0096,Jogo de panelas,Casa,Petrolina,3,329.0,completed
+PED0119,2025-12-25,CLI0052,Livro de Gestão,Livros,Olinda,1,74.9,completed
+PED0120,2025-08-10,CLI0095,Fone Bluetooth,Eletrônicos,Olinda,2,149.9,completed
+PED0121,2025-12-11,CLI0106,Cafeteira,Casa,Olinda,1,219.9,completed
+PED0122,2025-09-23,CLI0084,Luminária,Casa,Jaboatão,3,99.9,completed
+PED0123,2025-02-16,CLI0061,Livro de Finanças,Livros,Olinda,1,94.9,completed
+PED0124,2025-06-18,CLI0053,Mouse sem fio,Eletrônicos,Garanhuns,1,89.9,completed
+PED0125,2025-08-21,CLI0012,Livro de Python,Livros,Olinda,1,89.9,completed
+PED0126,2025-12-03,CLI0112,Livro de Python,Livros,Petrolina,1,89.9,completed
+PED0127,2025-11-17,CLI0057,Colchonete,Esportes,Recife,1,119.9,completed
+PED0128,2025-12-24,CLI0063,Colchonete,Esportes,Recife,1,119.9,completed
+PED0129,2025-06-09,CLI0071,Liquidificador,Casa,Recife,1,179.9,completed
+PED0130,2025-03-02,CLI0083,Monitor 24 pol,Eletrônicos,Caruaru,1,899.0,completed
+PED0131,2025-09-05,CLI0061,Colchonete,Esportes,Caruaru,1,119.9,completed
+PED0132,2025-02-05,CLI0036,Liquidificador,Casa,Jaboatão,1,179.9,completed
+PED0133,2025-05-25,CLI0093,Tênis corrida,Esportes,Olinda,2,349.9,completed
+PED0134,2025-08-17,CLI0069,Livro de Dados,Livros,Jaboatão,1,109.9,completed
+PED0135,2025-06-14,CLI0112,Livro de Finanças,Livros,Caruaru,4,94.9,completed
+PED0136,2025-07-30,CLI0006,Livro de Dados,Livros,Olinda,2,109.9,completed
+PED0137,2025-12-06,CLI0102,Livro de Finanças,Livros,Garanhuns,4,94.9,completed
+PED0138,2025-09-15,CLI0076,Mouse sem fio,Eletrônicos,Olinda,3,89.9,cancelled
+PED0139,2025-09-27,CLI0059,Livro de Python,Livros,Recife,2,89.9,completed
+PED0140,2025-08-29,CLI0101,Cafeteira,Casa,Olinda,1,219.9,completed
+PED0141,2025-12-12,CLI0110,Teclado mecânico,Eletrônicos,Petrolina,1,259.9,completed
+PED0142,2025-11-13,CLI0009,Livro de Python,Livros,Caruaru,2,89.9,pending
+PED0143,2025-08-11,CLI0013,Cafeteira,Casa,Garanhuns,2,219.9,completed
+PED0144,2025-01-15,CLI0006,Jogo de panelas,Casa,Olinda,2,329.0,completed
+PED0145,2025-03-16,CLI0032,Colchonete,Esportes,Petrolina,1,119.9,completed
+PED0146,2025-03-31,CLI0011,Liquidificador,Casa,Petrolina,3,179.9,completed
+PED0147,2025-10-26,CLI0019,Luminária,Casa,Caruaru,1,99.9,completed
+PED0148,2025-08-27,CLI0037,Tênis corrida,Esportes,Garanhuns,1,349.9,completed
+PED0149,2025-11-24,CLI0055,Garrafa térmica,Esportes,Garanhuns,1,79.9,cancelled
+PED0150,2025-09-05,CLI0014,Luminária,Casa,Caruaru,1,99.9,completed
+PED0151,2025-01-12,CLI0107,Garrafa térmica,Esportes,Garanhuns,1,79.9,completed
+PED0152,2025-05-27,CLI0100,Monitor 24 pol,Eletrônicos,Caruaru,2,899.0,completed
+PED0153,2025-12-14,CLI0097,Jogo de panelas,Casa,Garanhuns,2,329.0,completed
+PED0154,2025-11-18,CLI0083,Cafeteira,Casa,Recife,1,219.9,completed
+PED0155,2025-02-16,CLI0038,Mochila esportiva,Esportes,Olinda,2,159.9,completed
+PED0156,2025-09-29,CLI0065,Jogo de panelas,Casa,Olinda,2,329.0,completed
+PED0157,2025-06-23,CLI0103,Livro de Gestão,Livros,Recife,1,74.9,completed
+PED0158,2025-10-13,CLI0047,Luminária,Casa,Recife,2,99.9,completed
+PED0159,2025-07-08,CLI0087,Monitor 24 pol,Eletrônicos,Garanhuns,2,899.0,completed
+PED0160,2025-12-12,CLI0030,Tênis corrida,Esportes,Jaboatão,1,349.9,cancelled
+PED0161,2025-11-28,CLI0009,Mochila esportiva,Esportes,Garanhuns,2,159.9,cancelled
+PED0162,2025-03-01,CLI0018,Colchonete,Esportes,Recife,3,119.9,completed
+PED0163,2025-02-19,CLI0031,Livro de Python,Livros,Petrolina,1,89.9,completed
+PED0164,2025-08-01,CLI0084,Livro de Dados,Livros,Recife,2,109.9,completed
+PED0165,2025-12-20,CLI0048,Tênis corrida,Esportes,Caruaru,1,349.9,pending
+PED0166,2025-12-18,CLI0048,Tênis corrida,Esportes,Petrolina,3,349.9,completed
+PED0167,2025-05-22,CLI0025,Monitor 24 pol,Eletrônicos,Recife,3,899.0,cancelled
+PED0168,2025-11-25,CLI0082,Mouse sem fio,Eletrônicos,Petrolina,4,89.9,completed
+PED0169,2025-03-06,CLI0101,Mochila esportiva,Esportes,Petrolina,1,159.9,cancelled
+PED0170,2025-04-30,CLI0043,Liquidificador,Casa,Caruaru,2,179.9,completed
+PED0171,2025-03-08,CLI0070,Mochila esportiva,Esportes,Olinda,2,159.9,completed
+PED0172,2025-01-08,CLI0046,Mouse sem fio,Eletrônicos,Caruaru,1,89.9,completed
+PED0173,2025-03-06,CLI0095,Tênis corrida,Esportes,Jaboatão,1,349.9,completed
+PED0174,2025-07-05,CLI0066,Livro de Finanças,Livros,Petrolina,1,94.9,completed
+PED0175,2025-08-23,CLI0083,Teclado mecânico,Eletrônicos,Recife,1,259.9,completed
+PED0176,2025-12-18,CLI0014,Livro de Finanças,Livros,Jaboatão,2,94.9,completed
+PED0177,2025-11-08,CLI0019,Teclado mecânico,Eletrônicos,Recife,1,259.9,completed
+PED0178,2025-11-02,CLI0068,Colchonete,Esportes,Olinda,1,119.9,completed
+PED0179,2025-12-02,CLI0084,Fone Bluetooth,Eletrônicos,Petrolina,2,149.9,completed
+PED0180,2025-07-31,CLI0044,Livro de Dados,Livros,Jaboatão,1,109.9,completed
+PED0181,2025-06-10,CLI0086,Colchonete,Esportes,Olinda,1,119.9,completed
+PED0182,2025-02-16,CLI0107,Livro de Python,Livros,Recife,1,89.9,completed
+PED0183,2025-10-12,CLI0008,Mochila esportiva,Esportes,Petrolina,4,159.9,completed
+PED0184,2025-07-01,CLI0112,Monitor 24 pol,Eletrônicos,Garanhuns,3,899.0,completed
+PED0185,2025-11-04,CLI0040,Teclado mecânico,Eletrônicos,Olinda,1,259.9,completed
+PED0186,2025-04-25,CLI0109,Luminária,Casa,Recife,1,99.9,completed
+PED0187,2025-10-21,CLI0029,Teclado mecânico,Eletrônicos,Jaboatão,2,259.9,pending
+PED0188,2025-01-15,CLI0024,Teclado mecânico,Eletrônicos,Olinda,2,259.9,completed
+PED0189,2025-01-04,CLI0024,Garrafa térmica,Esportes,Caruaru,1,79.9,completed
+PED0190,2025-02-16,CLI0096,Cafeteira,Casa,Petrolina,1,219.9,completed
+PED0191,2025-07-09,CLI0040,Mochila esportiva,Esportes,Garanhuns,1,159.9,pending
+PED0192,2025-03-21,CLI0021,Fone Bluetooth,Eletrônicos,Petrolina,1,149.9,completed
+PED0193,2025-09-06,CLI0078,Livro de Finanças,Livros,Jaboatão,1,94.9,completed
+PED0194,2025-08-09,CLI0015,Teclado mecânico,Eletrônicos,Olinda,2,259.9,completed
+PED0195,2025-04-23,CLI0051,Tênis corrida,Esportes,Petrolina,1,349.9,completed
+PED0196,2025-05-11,CLI0038,Liquidificador,Casa,Olinda,1,179.9,completed
+PED0197,2025-03-08,CLI0049,Livro de Dados,Livros,Petrolina,2,109.9,completed
+PED0198,2025-07-23,CLI0111,Tênis corrida,Esportes,Garanhuns,1,349.9,completed
+PED0199,2025-10-22,CLI0055,Teclado mecânico,Eletrônicos,Petrolina,1,259.9,completed
+PED0200,2025-07-27,CLI0003,Tênis corrida,Esportes,Olinda,1,349.9,pending
+PED0201,2025-02-15,CLI0056,Livro de Gestão,Livros,Recife,1,74.9,completed
+PED0202,2025-06-08,CLI0096,Monitor 24 pol,Eletrônicos,Olinda,1,899.0,completed
+PED0203,2025-09-29,CLI0066,Fone Bluetooth,Eletrônicos,Caruaru,3,149.9,completed
+PED0204,2025-02-22,CLI0019,Liquidificador,Casa,Olinda,1,179.9,completed
+PED0205,2025-11-18,CLI0064,Mouse sem fio,Eletrônicos,Jaboatão,2,89.9,completed
+PED0206,2025-11-18,CLI0041,Livro de Gestão,Livros,Caruaru,1,74.9,completed
+PED0207,2025-10-30,CLI0008,Garrafa térmica,Esportes,Olinda,1,79.9,completed
+PED0208,2025-01-30,CLI0048,Livro de Python,Livros,Olinda,1,89.9,cancelled
+PED0209,2025-08-25,CLI0075,Monitor 24 pol,Eletrônicos,Petrolina,4,899.0,completed
+PED0210,2025-10-20,CLI0084,Monitor 24 pol,Eletrônicos,Caruaru,1,899.0,completed
+PED0211,2025-08-19,CLI0014,Cafeteira,Casa,Olinda,4,219.9,completed
+PED0212,2025-05-07,CLI0091,Cafeteira,Casa,Jaboatão,4,219.9,completed
+PED0213,2025-07-10,CLI0037,Jogo de panelas,Casa,Jaboatão,1,329.0,completed
+PED0214,2025-02-03,CLI0043,Teclado mecânico,Eletrônicos,Recife,1,259.9,completed
+PED0215,2025-06-20,CLI0011,Mochila esportiva,Esportes,Petrolina,2,159.9,cancelled
+PED0216,2025-03-08,CLI0077,Colchonete,Esportes,Garanhuns,3,119.9,completed
+PED0217,2025-03-07,CLI0086,Livro de Gestão,Livros,Garanhuns,2,74.9,completed
+PED0218,2025-09-18,CLI0047,Monitor 24 pol,Eletrônicos,Recife,1,899.0,completed
+PED0219,2025-09-06,CLI0025,Jogo de panelas,Casa,Caruaru,4,329.0,completed
+PED0220,2025-09-17,CLI0099,Tênis corrida,Esportes,Petrolina,2,349.9,cancelled
+PED0221,2025-11-13,CLI0017,Teclado mecânico,Eletrônicos,Petrolina,1,259.9,completed
+PED0222,2025-01-23,CLI0053,Luminária,Casa,Olinda,2,99.9,completed
+PED0223,2025-08-18,CLI0030,Livro de Gestão,Livros,Petrolina,1,74.9,pending
+PED0224,2025-07-08,CLI0087,Livro de Dados,Livros,Petrolina,4,109.9,completed
+PED0225,2025-09-15,CLI0068,Colchonete,Esportes,Jaboatão,4,119.9,completed
+PED0226,2025-01-27,CLI0083,Jogo de panelas,Casa,Jaboatão,3,329.0,completed
+PED0227,2025-05-26,CLI0011,Fone Bluetooth,Eletrônicos,Caruaru,1,149.9,cancelled
+PED0228,2025-02-16,CLI0029,Luminária,Casa,Jaboatão,3,99.9,pending
+PED0229,2025-07-22,CLI0065,Livro de Python,Livros,Olinda,1,89.9,pending
+PED0230,2025-01-15,CLI0041,Mochila esportiva,Esportes,Recife,2,159.9,completed
+PED0231,2025-01-20,CLI0037,Liquidificador,Casa,Jaboatão,2,179.9,completed
+PED0232,2025-11-12,CLI0001,Livro de Finanças,Livros,Recife,1,94.9,completed
+PED0233,2025-02-26,CLI0100,Luminária,Casa,Olinda,1,99.9,completed
+PED0234,2025-11-24,CLI0102,Luminária,Casa,Petrolina,1,99.9,completed
+PED0235,2025-11-20,CLI0066,Livro de Python,Livros,Petrolina,1,89.9,completed
+PED0236,2025-11-11,CLI0046,Livro de Python,Livros,Caruaru,1,89.9,completed
+PED0237,2025-02-04,CLI0068,Teclado mecânico,Eletrônicos,Petrolina,1,259.9,pending
+PED0238,2025-08-29,CLI0006,Monitor 24 pol,Eletrônicos,Garanhuns,1,899.0,completed
+PED0239,2025-02-04,CLI0045,Teclado mecânico,Eletrônicos,Caruaru,2,259.9,completed
+PED0240,2025-01-23,CLI0046,Mochila esportiva,Esportes,Petrolina,1,159.9,completed
+PED0241,2025-11-20,CLI0024,Livro de Finanças,Livros,Caruaru,1,94.9,completed
+PED0242,2025-05-31,CLI0026,Livro de Python,Livros,Recife,2,89.9,cancelled
+PED0243,2025-09-21,CLI0051,Garrafa térmica,Esportes,Petrolina,1,79.9,completed
+PED0244,2025-07-02,CLI0111,Jogo de panelas,Casa,Recife,3,329.0,completed
+PED0245,2025-08-12,CLI0114,Teclado mecânico,Eletrônicos,Jaboatão,2,259.9,cancelled
+PED0246,2025-04-06,CLI0064,Livro de Gestão,Livros,Garanhuns,1,74.9,pending
+PED0247,2025-08-06,CLI0011,Tênis corrida,Esportes,Jaboatão,2,349.9,cancelled
+PED0248,2025-02-22,CLI0011,Garrafa térmica,Esportes,Olinda,2,79.9,completed
+PED0249,2025-12-20,CLI0057,Livro de Dados,Livros,Olinda,1,109.9,completed
+PED0250,2025-05-21,CLI0082,Colchonete,Esportes,Recife,1,119.9,completed
+PED0251,2025-01-16,CLI0019,Mochila esportiva,Esportes,Petrolina,2,159.9,completed
+PED0252,2025-05-01,CLI0100,Cafeteira,Casa,Garanhuns,1,219.9,completed
+PED0253,2025-12-14,CLI0058,Mouse sem fio,Eletrônicos,Olinda,1,89.9,completed
+PED0254,2025-07-23,CLI0041,Jogo de panelas,Casa,Garanhuns,1,329.0,pending
+PED0255,2025-09-13,CLI0067,Mouse sem fio,Eletrônicos,Jaboatão,3,89.9,completed
+PED0256,2025-04-20,CLI0079,Colchonete,Esportes,Olinda,2,119.9,pending
+PED0257,2025-03-11,CLI0110,Cafeteira,Casa,Recife,1,219.9,cancelled
+PED0258,2025-12-16,CLI0109,Livro de Python,Livros,Olinda,2,89.9,completed
+PED0259,2025-03-22,CLI0092,Garrafa térmica,Esportes,Garanhuns,3,79.9,completed
+PED0260,2025-03-04,CLI0026,Mochila esportiva,Esportes,Caruaru,1,159.9,completed
+PED0261,2025-08-28,CLI0103,Garrafa térmica,Esportes,Petrolina,1,79.9,cancelled
+PED0262,2025-07-23,CLI0092,Teclado mecânico,Eletrônicos,Garanhuns,1,259.9,completed
+PED0263,2025-03-06,CLI0041,Livro de Python,Livros,Garanhuns,1,89.9,completed
+PED0264,2025-10-10,CLI0082,Mochila esportiva,Esportes,Petrolina,1,159.9,pending
+PED0265,2025-03-05,CLI0067,Livro de Python,Livros,Caruaru,1,89.9,completed
+PED0266,2025-09-23,CLI0115,Jogo de panelas,Casa,Olinda,2,329.0,completed
+PED0267,2025-11-17,CLI0039,Mochila esportiva,Esportes,Petrolina,1,159.9,completed
+PED0268,2025-03-29,CLI0085,Liquidificador,Casa,Petrolina,2,179.9,completed
+PED0269,2025-02-11,CLI0006,Fone Bluetooth,Eletrônicos,Garanhuns,2,149.9,completed
+PED0270,2025-11-13,CLI0082,Luminária,Casa,Recife,1,99.9,completed
+PED0271,2025-09-05,CLI0032,Garrafa térmica,Esportes,Garanhuns,1,79.9,completed
+PED0272,2025-08-14,CLI0054,Mouse sem fio,Eletrônicos,Jaboatão,1,89.9,completed
+PED0273,2025-06-13,CLI0094,Jogo de panelas,Casa,Olinda,4,329.0,completed
+PED0274,2025-06-13,CLI0031,Tênis corrida,Esportes,Jaboatão,1,349.9,completed
+PED0275,2025-01-26,CLI0038,Cafeteira,Casa,Jaboatão,3,219.9,completed
+PED0276,2025-10-23,CLI0093,Jogo de panelas,Casa,Olinda,1,329.0,completed
+PED0277,2025-06-07,CLI0064,Livro de Finanças,Livros,Recife,1,94.9,completed
+PED0278,2025-04-21,CLI0075,Livro de Dados,Livros,Olinda,1,109.9,completed
+PED0279,2025-10-02,CLI0002,Livro de Gestão,Livros,Recife,1,74.9,cancelled
+PED0280,2025-07-07,CLI0006,Colchonete,Esportes,Jaboatão,1,119.9,completed
+PED0281,2025-02-07,CLI0050,Garrafa térmica,Esportes,Petrolina,1,79.9,completed
+PED0282,2025-02-19,CLI0051,Mouse sem fio,Eletrônicos,Olinda,2,89.9,completed
+PED0283,2025-04-12,CLI0078,Mochila esportiva,Esportes,Petrolina,1,159.9,completed
+PED0284,2025-06-20,CLI0103,Mouse sem fio,Eletrônicos,Jaboatão,1,89.9,completed
+PED0285,2025-11-10,CLI0041,Jogo de panelas,Casa,Caruaru,1,329.0,completed
+PED0286,2025-09-17,CLI0107,Garrafa térmica,Esportes,Petrolina,1,79.9,completed
+PED0287,2025-01-09,CLI0048,Colchonete,Esportes,Olinda,2,119.9,pending
+PED0288,2025-11-02,CLI0061,Tênis corrida,Esportes,Olinda,4,349.9,completed
+PED0289,2025-10-26,CLI0062,Cafeteira,Casa,Caruaru,1,219.9,completed
+PED0290,2025-12-15,CLI0032,Livro de Dados,Livros,Recife,1,109.9,completed
+PED0291,2025-08-14,CLI0041,Cafeteira,Casa,Jaboatão,1,219.9,completed
+PED0292,2025-02-01,CLI0091,Livro de Finanças,Livros,Caruaru,1,94.9,completed
+PED0293,2025-06-10,CLI0023,Livro de Finanças,Livros,Jaboatão,3,94.9,completed
+PED0294,2025-11-09,CLI0062,Garrafa térmica,Esportes,Caruaru,4,79.9,completed
+PED0295,2025-06-02,CLI0099,Mochila esportiva,Esportes,Olinda,2,159.9,completed
+PED0296,2025-09-03,CLI0045,Livro de Gestão,Livros,Petrolina,3,74.9,completed
+PED0297,2025-03-04,CLI0074,Garrafa térmica,Esportes,Garanhuns,1,79.9,cancelled
+PED0298,2025-03-16,CLI0038,Livro de Gestão,Livros,Recife,1,74.9,completed
+PED0299,2025-12-02,CLI0033,Colchonete,Esportes,Garanhuns,1,119.9,completed
+PED0300,2025-03-12,CLI0014,Garrafa térmica,Esportes,Petrolina,2,79.9,completed
