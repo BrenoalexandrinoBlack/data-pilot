@@ -1,4 +1,4 @@
-# 🧭 Data Pilot — Painel Inteligente de Vendas
+#  Data Pilot - Painel Inteligente de Vendas
 
 Aplicação em Python com dashboard de vendas e chat em português integrado ao OpenRouter por tool calling.
 
